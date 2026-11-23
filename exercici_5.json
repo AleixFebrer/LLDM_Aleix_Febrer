@@ -1,0 +1,40 @@
+{
+    "enquestes": [
+        {
+            "id": 1,
+            "titol": "Videojocs",
+            "activa": true,
+            "preguntes": [
+                {
+                    "ordre": 1,
+                    "text": "Quina consola tens?",
+                    "tipus": "opcio_multiple",
+                    "opcions": ["PS5", "Xbox", "Switch2"]
+                },
+                {
+                    "ordre": 2,
+                    "text": "A que jugues?",
+                    "tipus": "text_lliure"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "titol": "Menjar",
+            "activa": false,
+            "preguntes": [
+                {
+                    "ordre": 1,
+                    "text": "Que prefereixes menjar?",
+                    "tipus": "opcio_multiple",
+                    "opcions": ["Pizza", "Sushi", "Hamburguesa"]
+                },
+                {
+                    "ordre": 2,
+                    "text": "Quin menjar t'agrada mes?",
+                    "tipus": "text_lliure"
+                }
+            ]
+        }
+    ]
+}
