@@ -1,0 +1,106 @@
+
+/* Estil general de les quatre pàgines */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+/* Capçalera i menú */
+header {
+  padding: 20px;
+  background-color: #284438;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 16px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 6px 10px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  background-color: #426653;
+  text-decoration: underline;
+}
+
+/* Contingut principal i cita */
+main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 20px;
+  background-color: white;
+}
+
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-left: 4px solid #426653;
+  background-color: #edf3ef;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+/* Taula de béns culturals */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+thead,
+tfoot {
+  background-color: #edf3ef;
+}
+
+/* Imatge i vídeo */
+figure {
+  margin: 16px 0;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Peu de pàgina */
+footer {
+  padding: 12px;
+  background-color: #284438;
+  color: white;
+  text-align: center;
+}
